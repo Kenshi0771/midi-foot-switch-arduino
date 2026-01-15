@@ -16,9 +16,9 @@
 
 | № | Library name|
 | --------- | --------- |
-| 1  	    | 		Adafruin BusIO 	|
-| 2  	    | 		Adafruin GFX Library 	|
-| 3  	    | 		Adafruin SSD1306 	|
+| 1  	    | 		Adafruit BusIO 	|
+| 2  	    | 		Adafruit GFX Library 	|
+| 3  	    | 		Adafruit SSD1306 	|
 | 4  	    | 		EncButton 	|
 | 5  	    | 		GyverIO 	|
 | 6  	    | 		PinChangeInterrupt 	|
